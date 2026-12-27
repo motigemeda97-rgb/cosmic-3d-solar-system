@@ -1,16 +1,26 @@
-# React + Vite
+# COSMIC — 3D Solar System Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, futuristic 3D Solar System Explorer built with **React**, **Three.js**, **React Three Fiber**, **Drei**, **Tailwind CSS**, and **Lucide React**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Interactive 3D Solar System**: Glowing animated Sun with Fresnel chromosphere and corona halos, all eight planets (Mercury through Neptune) with custom procedural canvas textures, Earth's rotating cloud layer and orbiting Moon, Saturn's concentric rings with Cassini Division, Uranus's extreme 97.8° axial tilt & faint rings, and an instanced rocky asteroid belt.
+- **Deep Space Atmosphere**: Layered starfield combining Drei `<Stars />`, multi-color celestial point stars, and volumetric purple/blue/cyan nebula sprites.
+- **Smooth Camera & Exploration**: Full OrbitControls (drag to orbit, scroll/pinch to zoom, right-drag to pan), smooth fly-to focus transitions that continuously track moving planets, and instant camera reset.
+- **Telemetry Sidebar & Bottom Dock**: Click any planet, floating label, or bottom dock button to inspect diameter, distance from Sun, orbital period, rotation period, surface temperature, gravity, moons, and key facts.
+- **Simulation Controls**: Play/Pause orbital animation, adjustable speed slider (`0.1x` – `5.0x`), toggle orbital paths, toggle planet labels, and keyboard shortcuts (`Space`, `R`, `←`/`→`, `O`, `L`, `Esc`).
+- **Responsive Glassmorphism UI**: Optimized layouts for desktop, tablet, and mobile with an animated cosmic loading screen.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Build
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run build
+npm run preview
+```

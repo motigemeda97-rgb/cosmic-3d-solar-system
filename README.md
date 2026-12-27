@@ -1,4 +1,5 @@
 # COSMIC — 3D Solar System Explorer
+[🌍 Live Demo](https://cosmic-3d-solar-systems.vercel.app/)
 
 An interactive, futuristic 3D Solar System Explorer built with **React**, **Three.js**, **React Three Fiber**, **Drei**, **Tailwind CSS**, and **Lucide React**.
 
